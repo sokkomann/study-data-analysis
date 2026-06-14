@@ -1,20 +1,16 @@
 # 데이터분석
 
-통계 기초부터 NumPy·Pandas·시각화·RFM 분석까지, 데이터 분석 전 과정을 학습한 기록.
 
-## 학습 내용
+| 주제 | 핵심 내용 |
+|------|-----------|
+| 통계와 확률 기초 | 변량·도수분포표, 평균·분산·표준편차, 확률변수와 확률분포, 정규분포와 표준화 |
+| NumPy | ndarray, 인덱싱, 정렬, 벡터와 내적, 선형대수 기초 |
+| Pandas | DataFrame/Series, 전처리(결측·중복·이상치), 집계, 공공데이터 분석 |
+| 데이터 시각화 | Matplotlib/Seaborn, 데이터 유형별 차트 선택, 가설 검증 보고서 |
+| RFM 분석 | Recency·Frequency·Monetary 기반 고객 등급화와 마케팅 전략 |
 
-| 폴더 | 주제 | 핵심 내용 |
-|------|------|-----------|
-| `a_intro` | 통계와 확률 기초 | 변량·도수분포표, 평균·분산·표준편차, 확률변수와 확률분포, 정규분포와 표준화 |
-| `b_numpy` | NumPy | ndarray, 인덱싱, 정렬, 벡터와 내적, 선형대수 기초 |
-| `c_pandas` | Pandas | DataFrame/Series, 전처리(결측·중복·이상치), 집계, 공공데이터 분석 |
-| `d_visualization` | 데이터 시각화 | Matplotlib/Seaborn, 데이터 유형별 차트 선택, 가설 검증 보고서 |
-| `e_rfm` | RFM 분석 | Recency·Frequency·Monetary 기반 고객 등급화와 마케팅 전략 |
 
-## 사용 기술
-
-| 구분 | 도구 |
+| 주제 | 도구 |
 |------|------|
 | 언어 | Python |
 | 데이터 처리 | NumPy, Pandas |
