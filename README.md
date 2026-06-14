@@ -1,4 +1,4 @@
-# DATA ANALYSIS
+# 데이터분석
 
 통계 기초부터 NumPy·Pandas·시각화·RFM 분석까지, 데이터 분석 전 과정을 학습한 기록.
 
